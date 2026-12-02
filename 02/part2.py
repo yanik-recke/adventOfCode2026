@@ -32,4 +32,4 @@ def part2(start: str):
     return solve(longest)
 
 # guess starting char
-print(max([part2(x) for x in pattern]))
+print(max([part2(x) for x in pattern[:6]]))
