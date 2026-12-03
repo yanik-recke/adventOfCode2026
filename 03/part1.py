@@ -9,15 +9,6 @@ trees = {
     (c, r) for r, l in enumerate(lines) for c, y in enumerate(l) if y == "#"
 }
 
-sorted_by_x = {
-    c: (c, r) for (c, r) in sorted(trees, key=lambda x: x[0])
-}
-
-sorted_by_y = {
-    r: (c, r) for (c, r) in sorted(trees, key=lambda x: x[1])
-}
-
-
 squares = 0
 
 for (x, y) in trees:
