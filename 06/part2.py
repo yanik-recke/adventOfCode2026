@@ -39,8 +39,6 @@ def pretty_print(g):
                 tmp += "SSSS"
         print(tmp)
 
-# pretty_print(grid)
-
 # find a corner
 curr = None
 while not curr:
@@ -50,6 +48,7 @@ while not curr:
 if not curr: raise OverflowError
 
 placed = set()
+
 # build outer ring, step by step
 # top row
 for col in range(0, w):
@@ -101,8 +100,6 @@ for row in range(h - 2, 0, -1):
                     curr = n
                     break
 
-# pretty_print(grid)
-
 offsets = [(1, 0), (-1, 0), (0, 1), (0, -1)]
 
 def find_shared(conns: list[int]) -> int:
@@ -127,7 +124,6 @@ for row in range(h):
             grid[(row, col)] = p
             placed.add(p)
 
-
 def find_1_2_3(g):
     result = {}
 
@@ -145,24 +141,6 @@ def find_1_2_3(g):
             result[2026] = pos
 
     return result
-
-# pretty_print(grid)
-
-# print("---")
-
-# # flip down
-# for row in range(h // 2):
-#     for col in range(w):
-#         temp = grid[(row, col)]
-#         grid[(row, col)] = grid[(h - 1 - row, col)]
-#         grid[(h - 1 - row, col)] = temp
-
-# # flip right
-# for row in range(h):
-#     for col in range(w // 2):
-#         temp = grid[(row, col)]
-#         grid[(row, col)] = grid[(row, w - 1 - col)]
-#         grid[(row, w - 1 - col)] = temp
 
 # remember x = col, y = row so (row, col)
 target_1 = (30, 47)
